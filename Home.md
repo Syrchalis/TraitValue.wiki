@@ -3,4 +3,4 @@ Trait Value is a mod that aims to add numeric values to traits, which can then b
 If your mod adds traits, adding values is very simple and does not require a reference to this library.
 * [Adding values to traits](https://github.com/Syrchalis/TraitValue/wiki/Adding-values-to-traits)
 
-If you want to use the values in your mod you need to reference the library to use the mod extension.
+If you want to use trait values in your mod you need to reference the library to use the mod extension.
