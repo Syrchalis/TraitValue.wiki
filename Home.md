@@ -4,3 +4,5 @@ If your mod adds traits, adding values is very simple and does not require a ref
 * [Adding values to traits](https://github.com/Syrchalis/TraitValue/wiki/Adding-values-to-traits)
 
 If you want to use trait values in your mod you need to reference the library to use the mod extension.
+
+* [Using trait values](https://github.com/Syrchalis/TraitValue/wiki/Using-trait-values)
