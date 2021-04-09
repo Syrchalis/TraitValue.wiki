@@ -56,3 +56,27 @@ If you want a general guideline:
 * +10 = convenient trait, minor impact/convenience - or situational trait that tends to be good
 * +20 = good trait, notable impact/convenience
 * +30 = amazing trait, huge impact/convenience
+
+
+### New degrees
+If you simply expand on existing traits by adding degrees to them (for example, Individuality adds a degree +2 to "ShootingAccuracy", which only has -1 (TriggerHappy) and +1 (CarefulShooter)) you can do this as follows:
+```xml
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[SYR] Trait Value</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>*/TraitDef[defName = "ShootingAccuracy"]/modExtensions/li[@Class="SyrTraitValue.TraitValueExtension"]/traitValues</xpath>
+          <value>
+            <li>2, 30</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+```
+The xpath explained: It looks for the TraitDef `ShootingAccuracy`, node `modExtension`, with attribute `SyrTraitValue.TraitValueExtension`. This brings us into the correct modExtension. From there we navigate into the list of values with `/traitValues` and simply add a list item `<li>2, 30</li>`.
+
+Note: If you add a degree to a trait for which you are not 100% sure it'll have the modExtension, you possibly need to create a `PatchOperationConditional` which adds either the value for the degree, or if the modExtension isn't there the entire modExtension.
