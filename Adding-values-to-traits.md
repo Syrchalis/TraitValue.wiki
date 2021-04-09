@@ -1,3 +1,4 @@
+### Patch
 To add a value to a trait simply create an XML patch like this:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -25,10 +26,10 @@ To add a value to a trait simply create an XML patch like this:
           <value>
             <li Class="SyrTraitValue.TraitValueExtension">
               <traitValues>
-                <li>-2, -50</li>
+                <li>-2, -30</li>
                 <li>-1, -20</li>
                 <li>1, 20</li>
-                <li>2, 50</li>
+                <li>2, 30</li>
               </traitValues>
             </li>
           </value>
@@ -43,3 +44,15 @@ You need to create a list entry for each degree a trait has. If your trait has o
 as the degree will be zero, or you can completely leave out the zero and just write the value you want to give the trait like this: `<li>10</li>`.
 
 If your trait has several degrees you need to specify the degree with the value, otherwise it will not work. For guidance, look at the example above, "Nudist" is a trait with just one degree, Beauty has four degrees, none of which have the index 0.
+
+### Values
+I used values between -30 and 30 to describe the vanilla traits. These values fit my mod "Individuality" as well. If you have traits that are better or worse than vanilla traits, feel free to use values outside this range. 
+
+If you want a general guideline:
+-30 = terrible trait, huge impact/inconvenience on pawn efficiency
+-20 = bad trait, notable impact/inconvenience
+-10 = inconvenient trait or situational trait that tends to be bad
+0 = neutral/situation traits
++10 = convenient trait, minor impact/convenience - or situational trait that tends to be good
++20 = good trait, notable impact/convenience
++30 = amazing trait, huge impact/convenience
