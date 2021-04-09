@@ -37,7 +37,9 @@ To add a value to a trait simply create an XML patch like this:
     </match>
   </Operation>
 
-</Patch>```
-You need to create a list entry for each degree a trait has. If your trait has only one degree data, you can write ´<li>0, 10´ as the degree will be zero, or you can completely leave out the zero and just write the value you want to give the trait.
+</Patch>
+```
+You need to create a list entry for each degree a trait has. If your trait has only one degree data, you can write `<li>0, 10</li>`
+as the degree will be zero, or you can completely leave out the zero and just write the value you want to give the trait like this: `<li>10</li>`.
 
 If your trait has several degrees you need to specify the degree with the value, otherwise it will not work. For guidance, look at the example above, "Nudist" is a trait with just one degree, Beauty has four degrees, none of which have the index 0.
