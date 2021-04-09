@@ -49,10 +49,10 @@ If your trait has several degrees you need to specify the degree with the value,
 I used values between -30 and 30 to describe the vanilla traits. These values fit my mod "Individuality" as well. If you have traits that are better or worse than vanilla traits, feel free to use values outside this range. 
 
 If you want a general guideline:
--30 = terrible trait, huge impact/inconvenience on pawn efficiency
--20 = bad trait, notable impact/inconvenience
--10 = inconvenient trait or situational trait that tends to be bad
-0 = neutral/situation traits
-+10 = convenient trait, minor impact/convenience - or situational trait that tends to be good
-+20 = good trait, notable impact/convenience
-+30 = amazing trait, huge impact/convenience
+* -30 = terrible trait, huge impact/inconvenience on pawn efficiency
+* -20 = bad trait, notable impact/inconvenience
+* -10 = inconvenient trait or situational trait that tends to be bad
+* 0 = neutral/situation traits
+* +10 = convenient trait, minor impact/convenience - or situational trait that tends to be good
+* +20 = good trait, notable impact/convenience
+* +30 = amazing trait, huge impact/convenience
