@@ -1,1 +1,1 @@
-NYI
+Short version: You reference the library in your mod and access the defModExtension of traitDefs to get the values.
